@@ -1,0 +1,9 @@
+# Pilates Reformer Synchronization System
+# Python 3.10+ required
+
+# MQTT client for master-slave communication
+paho-mqtt>=2.0.0
+
+# VLC Python bindings for video playback
+# Note: Requires VLC Media Player to be installed on the system
+python-vlc>=3.0.0
